@@ -1,2 +1,0 @@
-# SC3040_Advanced_Software_Engineering_Lab
-AY25/26 Advanced Software Engineering
